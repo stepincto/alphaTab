@@ -66,7 +66,7 @@ internal final class EffectBandContainer {
 
     public var previousContainer: EffectBandContainer? {
         get {
-            return self._renderer.index == 0.0 ? nil : self._isTopContainer ? self._renderer.previousRenderer!.topEffects : self._renderer.previousRenderer!.bottomEffects
+            return self._renderer.index == 0.0 ? nil : self._isTopContainer ? self._renderer.previousRenderer?.topEffects : self._renderer.previousRenderer?.bottomEffects
         }
     }
 
